@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Cafe.net.vn - Coffee Machine Store</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings:
+            'FILL' 0,
+            'wght' 400,
+            'GRAD' 0,
+            'opsz' 24
+        }
+    </style>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#d46211",
+              "background-light": "#f8f7f6",
+              "background-dark": "#221810",
+              "text-primary-light": "#181411",
+              "text-secondary-light": "#897261",
+              "text-primary-dark": "#f8f7f6",
+              "text-secondary-dark": "#a18a7a",
+            },
+            fontFamily: {
+              "display": ["Plus Jakarta Sans", "Noto Sans", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col bg-background-light dark:bg-background-dark group/design-root overflow-x-hidden">
+<!-- Top App Bar -->
+<div class="sticky top-0 z-10 flex items-center bg-background-light dark:bg-background-dark p-4 justify-between border-b border-gray-200/50 dark:border-gray-700/50">
+<h1 class="text-text-primary-light dark:text-text-primary-dark text-xl font-bold leading-tight tracking-[-0.015em]">Cafe.net.vn</h1>
+<div class="flex items-center gap-2">
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-10 w-10 bg-transparent text-text-primary-light dark:text-text-primary-dark text-base font-bold leading-normal tracking-[0.015em]">
+<span class="material-symbols-outlined">search</span>
+</button>
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-10 w-10 bg-transparent text-text-primary-light dark:text-text-primary-dark text-base font-bold leading-normal tracking-[0.015em]">
+<span class="material-symbols-outlined">shopping_cart</span>
+</button>
+</div>
+</div>
+<div class="pb-24">
+<!-- Promotional Carousel -->
+<div class="relative flex h-auto w-full flex-col pt-4">
+<div class="flex overflow-x-auto snap-x snap-mandatory [-ms-scrollbar-style:none] [scrollbar-width:none] [&amp;::-webkit-scrollbar]:hidden">
+<div class="flex items-stretch px-4 gap-3">
+<div class="flex h-full flex-1 flex-col gap-4 rounded-xl min-w-[90vw] md:min-w-80 snap-center">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-xl flex flex-col justify-end p-4 bg-gradient-to-t from-black/60 to-transparent" data-alt="A sleek, modern espresso machine, the Barista Pro X, on a clean kitchen counter." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAi1DQ38ghdMpZzAPDqfsVCJQnBD6tLDLcUZsMOy9B3VmunrnCZGfkBU7Jou0RmjDxjLUv2CnA6WgAvyjzSpZmQ6U9nzDz_kuSpv6EQgI1UdKmyu91cQ-fv7ZTm7GpjEfOSApMtZfp6FanvOAKLdUPmk0dGqgbuL-4WQcnBRI6BQf09pWk5xiQUEVQZoG4Dcby7Fud40DVHQS183C-MDjrVpIhdue9k40fA3XlLK-FeDWs-rqeFUofvbC8lpxvDopJKS2QtFmemz2o");'>
+<p class="text-white text-lg font-bold leading-normal">New Arrival: The Barista Pro X</p>
+<p class="text-gray-200 text-sm font-normal leading-normal">The ultimate brewing experience.</p>
+</div>
+</div>
+<div class="flex h-full flex-1 flex-col gap-4 rounded-xl min-w-[90vw] md:min-w-80 snap-center">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-xl flex flex-col justify-end p-4 bg-gradient-to-t from-black/60 to-transparent" data-alt="A collection of stylish coffee grinders on display." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB2gSdEwgBzgWZ46ydpAEF0Ao9F15SDBcWCsVec6BQpI1cLpx6kpznNNiKdMoIJOYiTmxSxBACb3GbbnBm7cSBMps-mtYTOvho4hWPR9p950Q71kVCsef4eVOtvCs6ncPH7nNh2aElwC7CLIMLsFD71Q2QFG2N72TfBkNdI-2YYCin3FVozjbWRoTyTaCAjz9fEBPRLSnXJCL22CqOGaJNAecs4ucIHsbx_Dy8lCjp_xuZuhtEavfbWdYhAvLMHGvZbJ1c5UtkbCfI");'>
+<p class="text-white text-lg font-bold leading-normal">20% Off All Coffee Grinders</p>
+<p class="text-gray-200 text-sm font-normal leading-normal">Limited time offer.</p>
+</div>
+</div>
+<div class="flex h-full flex-1 flex-col gap-4 rounded-xl min-w-[90vw] md:min-w-80 snap-center">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-xl flex flex-col justify-end p-4 bg-gradient-to-t from-black/60 to-transparent" data-alt="An artfully arranged set of coffee accessories, including a pour-over dripper and a gooseneck kettle." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCkKRQajUVYoxv5Mgx-J1G8r_7LTkg_9cbbJIf9oZu4uMH-NMsTKqOFRFfUHpkBeNHpcH5yz19ya1uQIJ8PoyvxuLwnaLXVZAtSjuH9bApXzy7Rw9PDmi7LaBRmctnFKzVxSADW1FcECqq_bXrbknXliZvarBvhuR5XICC7nQWeJro38If99Mcfjr27_HXU-lQ-AXB9hTVPfdvsP-sAn6YbrXmHtXcVqyJ5CrVAU_73pOhV07QJNnVnayiuYe9uyeFcAEleFZIhggk");'>
+<p class="text-white text-lg font-bold leading-normal">Discover Our Signature Accessories</p>
+<p class="text-gray-200 text-sm font-normal leading-normal">Everything you need for the perfect cup.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Category Quick Links / Tabs -->
+<div class="pt-5 pb-3">
+<div class="flex overflow-x-auto [-ms-scrollbar-style:none] [scrollbar-width:none] [&amp;::-webkit-scrollbar]:hidden border-b border-gray-200/80 dark:border-gray-700/80 px-4 gap-6">
+<a class="flex flex-col items-center justify-center border-b-[3px] border-b-primary text-primary pb-[13px] pt-4 whitespace-nowrap" href="#">
+<p class="text-sm font-bold leading-normal tracking-[0.015em]">Espresso Machines</p>
+</a>
+<a class="flex flex-col items-center justify-center border-b-[3px] border-b-transparent text-text-secondary-light dark:text-text-secondary-dark pb-[13px] pt-4 whitespace-nowrap" href="#">
+<p class="text-sm font-bold leading-normal tracking-[0.015em]">Drip Brewers</p>
+</a>
+<a class="flex flex-col items-center justify-center border-b-[3px] border-b-transparent text-text-secondary-light dark:text-text-secondary-dark pb-[13px] pt-4 whitespace-nowrap" href="#">
+<p class="text-sm font-bold leading-normal tracking-[0.015em]">Grinders</p>
+</a>
+<a class="flex flex-col items-center justify-center border-b-[3px] border-b-transparent text-text-secondary-light dark:text-text-secondary-dark pb-[13px] pt-4 whitespace-nowrap" href="#">
+<p class="text-sm font-bold leading-normal tracking-[0.015em]">Accessories</p>
+</a>
+<a class="flex flex-col items-center justify-center border-b-[3px] border-b-transparent text-text-secondary-light dark:text-text-secondary-dark pb-[13px] pt-4 whitespace-nowrap" href="#">
+<p class="text-sm font-bold leading-normal tracking-[0.015em]">Coffee Beans</p>
+</a>
+</div>
+</div>
+<!-- Section Header -->
+<h2 class="text-text-primary-light dark:text-text-primary-dark text-[22px] font-bold leading-tight tracking-[-0.015em] px-4 pb-1 pt-6">Popular Machines</h2>
+<!-- Product Carousel -->
+<div class="flex overflow-x-auto [-ms-scrollbar-style:none] [scrollbar-width:none] [&amp;::-webkit-scrollbar]:hidden">
+<div class="flex items-stretch p-4 gap-4">
+<div class="flex h-full flex-1 flex-col rounded-xl bg-white dark:bg-black/20 shadow-[0_4px_12px_rgba(0,0,0,0.05)] dark:shadow-none min-w-44">
+<div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-t-xl flex flex-col" data-alt="The Breville Barista Express espresso machine." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCLuxIMws11W8JRjx0F3jVKRPLPLfqHc8cuQqUqWALT-MZY_Igc1x9wJTL7_YyEZlRh98fSB7983xqT2KLusvthw6-6wYSu45yENtbiGCbkz6xREs0188N0AcmjmvT5CXaKIgy4nv7qA-iTeP_q-z3cp4p_BsNpiMkh-mIervT871vdxj_hs9xSCmcs7Xj5d1aFAlGQhtUIAJ0r8KVhm9y9Qs51EcChwcx7CCWXtBu82PsK6mJNoWkhM7pelVUkjY79oY1VBNofSKs");'></div>
+<div class="flex flex-col flex-1 justify-between p-3 gap-3">
+<div>
+<p class="text-text-primary-light dark:text-text-primary-dark text-base font-medium leading-normal">Breville Barista Express</p>
+<p class="text-text-secondary-light dark:text-text-secondary-dark text-sm font-normal leading-normal">$699.95</p>
+</div>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em]">
+<span class="truncate">Add to Cart</span>
+</button>
+</div>
+</div>
+<div class="flex h-full flex-1 flex-col rounded-xl bg-white dark:bg-black/20 shadow-[0_4px_12px_rgba(0,0,0,0.05)] dark:shadow-none min-w-44">
+<div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-t-xl flex flex-col" data-alt="A professional-grade Technivorm Moccamaster coffee brewer." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAiP9nogjoWJUEzge_M2jP84nvXL3DJAZQ1zlrNl94u1soh5Xm12B0qlhRZoKkMPL8ZiUjZX9_kMsDUWHWYmhS6DgAk88Ap5nj6YJOrggV5FWXbu7LvYvKXcLFsqZc7MWwvugmuk7vpPFwvquWwYRnF-FyAVeWkmzVP_JDEjwKDNKm-KxwmInIYRjB3p9KrTCD5A7YKXjPQvlj6pplI8ZTEc0kvqTDkvgOpxAhgHQ2VhWVI7m4HffvN4zj0bMRXCrwGDSiNoMI5hO0");'></div>
+<div class="flex flex-col flex-1 justify-between p-3 gap-3">
+<div>
+<p class="text-text-primary-light dark:text-text-primary-dark text-base font-medium leading-normal">Technivorm Moccamaster</p>
+<p class="text-text-secondary-light dark:text-text-secondary-dark text-sm font-normal leading-normal">$309.00</p>
+</div>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em]">
+<span class="truncate">Add to Cart</span>
+</button>
+</div>
+</div>
+<div class="flex h-full flex-1 flex-col rounded-xl bg-white dark:bg-black/20 shadow-[0_4px_12px_rgba(0,0,0,0.05)] dark:shadow-none min-w-44">
+<div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-t-xl flex flex-col" data-alt="The sleek Baratza Encore coffee grinder." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCxYKIrxuKWbD_h22nyF_dhL4w5lv8m3sfQ2D3w3IAQs_lAb11tJDdqvvEYklET98z5E-SnVTSwIfvXI0Yo0JiD-2Vtuar7tAGycLnF83P86WSdON8YTkfZHIPwLap3k-F7UffiFEunQ9qTUBjDS7ptGb0xfGTZI34YnLVU5cE_FQM2MEhXmqE11Ea9QkzCqdmmetOtyped6_Md04MuKvNe5M-IdwwhTQIQt2nRI-Mj_H_SN07tfnrtxNyKs_ep6vX5PRCBVtnPdOE");'></div>
+<div class="flex flex-col flex-1 justify-between p-3 gap-3">
+<div>
+<p class="text-text-primary-light dark:text-text-primary-dark text-base font-medium leading-normal">Baratza Encore Grinder</p>
+<p class="text-text-secondary-light dark:text-text-secondary-dark text-sm font-normal leading-normal">$169.95</p>
+</div>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em]">
+<span class="truncate">Add to Cart</span>
+</button>
+</div>
+</div>
+<div class="flex h-full flex-1 flex-col rounded-xl bg-white dark:bg-black/20 shadow-[0_4px_12px_rgba(0,0,0,0.05)] dark:shadow-none min-w-44">
+<div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-t-xl flex flex-col" data-alt="A classic glass Hario V60 pour-over coffee dripper." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC-398p_b9KZZA0DL3LFPCdCDNAkezHatv9a9Db7S4IlK7yYv_TwMTyN0mnn4Ty2Nz_4VmMLgTPgKnO_PPdSnICTzpNkALU-JEOhzPBtU4F2MPjApgIx56p4aIZgAjdMmVwBMdKSn-IeT-0DnY0GO2VNE6_EVuuDVqoaFFQtbDHVV4qcUQKnAFdIzXcsW83rfjfxBHvmefeX3Qa76eqzsGyIi8jpaf8Aa16T0bW-JF3LPqY_GmwXR9kSbkpb51-2-1mUrCL4iG8BRI");'></div>
+<div class="flex flex-col flex-1 justify-between p-3 gap-3">
+<div>
+<p class="text-text-primary-light dark:text-text-primary-dark text-base font-medium leading-normal">Hario V60 Dripper</p>
+<p class="text-text-secondary-light dark:text-text-secondary-dark text-sm font-normal leading-normal">$25.00</p>
+</div>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em]">
+<span class="truncate">Add to Cart</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- CTA Banner -->
+<div class="px-4 pt-4">
+<div class="flex flex-col items-start justify-center rounded-xl bg-primary/20 dark:bg-primary/30 p-6">
+<h3 class="text-primary dark:text-orange-200 text-lg font-bold leading-tight">Expert Advice, Perfect Brew</h3>
+<p class="text-text-primary-light dark:text-text-primary-dark mt-1 text-sm">Not sure where to start? Check out our guides or contact our coffee experts for personalized recommendations.</p>
+<button class="mt-4 flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em]">
+<span class="truncate">Learn More</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Bottom Navigation Bar -->
+<div class="fixed bottom-0 left-0 right-0 z-10 bg-background-light dark:bg-background-dark border-t border-gray-200/50 dark:border-gray-700/50">
+<div class="flex justify-around items-center h-16 px-2">
+<a class="flex flex-col items-center justify-center gap-1 text-primary w-full h-full" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="text-xs font-bold">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-1 text-text-secondary-light dark:text-text-secondary-dark w-full h-full" href="#">
+<span class="material-symbols-outlined">category</span>
+<span class="text-xs font-medium">Categories</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-1 text-text-secondary-light dark:text-text-secondary-dark w-full h-full" href="#">
+<span class="material-symbols-outlined">favorite</span>
+<span class="text-xs font-medium">Wishlist</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-1 text-text-secondary-light dark:text-text-secondary-dark w-full h-full" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="text-xs font-medium">Profile</span>
+</a>
+</div>
+</div>
+</div>
+</body></html>

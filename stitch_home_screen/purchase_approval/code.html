@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Pending Purchase Requests</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#d46211",
+            "background-light": "#f8f7f6",
+            "background-dark": "#221810",
+            "success": "#28a745",
+            "danger": "#dc3545",
+            "warning": "#ffc107",
+            "text-light-primary": "#181411",
+            "text-light-secondary": "#897261",
+            "surface-light": "#ffffff",
+            "surface-light-secondary": "#f4f2f0",
+          },
+          fontFamily: {
+            "display": ["Plus Jakarta Sans", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.5rem",
+            "lg": "0.75rem",
+            "xl": "1rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<!-- Top App Bar -->
+<header class="sticky top-0 z-10 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm">
+<div class="flex items-center p-4 pb-2 justify-between">
+<div class="flex size-12 shrink-0 items-center justify-start">
+<span class="material-symbols-outlined text-text-light-primary dark:text-white">arrow_back</span>
+</div>
+<h1 class="text-text-light-primary dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center">Pending Requests</h1>
+<div class="flex w-12 items-center justify-end">
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-10 w-10 bg-transparent text-text-light-primary dark:text-white gap-2 text-base font-bold leading-normal tracking-[0.015em] min-w-0 p-0 relative">
+<span class="material-symbols-outlined text-2xl">filter_list</span>
+<div class="absolute top-1.5 right-1.5 flex h-2.5 w-2.5">
+<span class="absolute inline-flex h-full w-full animate-ping rounded-full bg-primary opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-primary"></span>
+</div>
+</button>
+</div>
+</div>
+<!-- Search Bar -->
+<div class="px-4 py-3">
+<label class="flex flex-col min-w-40 h-12 w-full">
+<div class="flex w-full flex-1 items-stretch rounded-lg h-full bg-surface-light-secondary dark:bg-white/10">
+<div class="text-text-light-secondary dark:text-gray-400 flex border-none items-center justify-center pl-4 rounded-l-lg border-r-0">
+<span class="material-symbols-outlined">search</span>
+</div>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-r-lg text-text-light-primary dark:text-white focus:outline-0 focus:ring-0 border-none bg-transparent focus:border-none h-full placeholder:text-text-light-secondary dark:placeholder:text-gray-400 px-2 text-base font-normal leading-normal" placeholder="Search by name, vendor, or item" value=""/>
+</div>
+</label>
+</div>
+<!-- Chips / Filters -->
+<div class="flex gap-3 px-4 pb-4 overflow-x-auto">
+<button class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-full bg-primary text-white pl-4 pr-4">
+<span class="material-symbols-outlined text-base">priority_high</span>
+<p class="text-sm font-medium leading-normal">High Priority</p>
+</button>
+<button class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-full bg-surface-light-secondary dark:bg-white/10 text-text-light-primary dark:text-white pl-4 pr-3">
+<p class="text-sm font-medium leading-normal">By Date</p>
+<span class="material-symbols-outlined text-lg">arrow_drop_down</span>
+</button>
+<button class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-full bg-surface-light-secondary dark:bg-white/10 text-text-light-primary dark:text-white pl-4 pr-3">
+<p class="text-sm font-medium leading-normal">By Requester</p>
+<span class="material-symbols-outlined text-lg">arrow_drop_down</span>
+</button>
+<button class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-full bg-surface-light-secondary dark:bg-white/10 text-text-light-primary dark:text-white pl-4 pr-3">
+<p class="text-sm font-medium leading-normal">By Department</p>
+<span class="material-symbols-outlined text-lg">arrow_drop_down</span>
+</button>
+</div>
+</header>
+<main class="flex-1 px-4 py-2 space-y-4">
+<!-- Request Card 1 -->
+<div class="flex flex-col items-stretch justify-start rounded-xl shadow-[0_4px_12px_rgba(0,0,0,0.05)] bg-surface-light dark:bg-background-dark dark:border dark:border-white/10">
+<div class="flex w-full min-w-72 grow flex-col items-stretch justify-center gap-4 p-4">
+<div class="flex items-center gap-3">
+<img class="h-10 w-10 rounded-full object-cover" data-alt="Profile picture of Alex Johnson" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDSEHsw-elyMXZVwQPYW_MaCgjOyjr_hLnMcJiwEAp0rUqF4K_2JSI4j064czhUEhvvOxnxAcvsLq-gLweB_gD_M1rXgaWcPsxd9Kcwx6wDxsngDlbex-38A9sD-tpAFAaIHvZ8laVbp9pqv29DNNC69lJ4RiYQsMoSG2yd1Y5E4e7cvX5XJ1p68W82yTetkYjZO5LXp6rzeZdO8hi7MBQanXjfGTscGh79A7_-B8kI68RRKa48l_rVSJ7nLAvQakLBOgXl2bfs3dc"/>
+<div class="flex-1">
+<p class="text-text-light-primary dark:text-white text-base font-bold leading-tight">Alex Johnson</p>
+<p class="text-text-light-secondary dark:text-gray-400 text-sm font-normal leading-normal">IT Department</p>
+</div>
+<p class="text-text-light-secondary dark:text-gray-400 text-sm font-normal leading-normal">2 days ago</p>
+</div>
+<div>
+<p class="text-text-light-primary dark:text-white text-lg font-bold leading-tight tracking-[-0.015em]">Req #P-7892: New Laptops</p>
+<p class="text-text-light-secondary dark:text-gray-400 text-sm font-normal leading-normal mt-1">3 items: Laptop, Monitor, Docking Station</p>
+</div>
+<div class="grid grid-cols-2 gap-x-4 gap-y-2 text-sm">
+<div>
+<p class="text-text-light-secondary dark:text-gray-400 font-normal">Total Cost</p>
+<p class="text-text-light-primary dark:text-white font-medium">$1,250.75</p>
+</div>
+<div>
+<p class="text-text-light-secondary dark:text-gray-400 font-normal">Vendor</p>
+<p class="text-text-light-primary dark:text-white font-medium">Tech Solutions Inc.</p>
+</div>
+</div>
+<!-- Progress Bar -->
+<div class="flex flex-col gap-2">
+<div class="flex gap-6 justify-between">
+<p class="text-text-light-secondary dark:text-gray-400 text-sm font-medium leading-normal">IT Hardware Q4 Budget</p>
+<p class="text-primary text-sm font-bold leading-normal">75% Used</p>
+</div>
+<div class="h-2 rounded-full bg-surface-light-secondary dark:bg-white/10">
+<div class="h-2 rounded-full bg-primary" style="width: 75%;"></div>
+</div>
+</div>
+</div>
+<!-- Action Buttons -->
+<div class="grid grid-cols-3 gap-2 border-t border-surface-light-secondary dark:border-white/10 p-2">
+<button class="flex h-10 items-center justify-center gap-x-2 rounded-lg bg-danger/10 text-danger text-sm font-bold">
+<span class="material-symbols-outlined text-base">close</span>
+<span>Reject</span>
+</button>
+<button class="flex h-10 items-center justify-center gap-x-2 rounded-lg bg-warning/20 text-yellow-600 dark:text-warning text-sm font-bold">
+<span class="material-symbols-outlined text-base">send</span>
+<span>Send Back</span>
+</button>
+<button class="flex h-10 items-center justify-center gap-x-2 rounded-lg bg-success text-white text-sm font-bold">
+<span class="material-symbols-outlined text-base">check</span>
+<span>Approve</span>
+</button>
+</div>
+</div>
+<!-- Request Card 2 -->
+<div class="flex flex-col items-stretch justify-start rounded-xl shadow-[0_4px_12px_rgba(0,0,0,0.05)] bg-surface-light dark:bg-background-dark dark:border dark:border-white/10">
+<div class="flex w-full min-w-72 grow flex-col items-stretch justify-center gap-4 p-4">
+<div class="flex items-center gap-3">
+<img class="h-10 w-10 rounded-full object-cover" data-alt="Profile picture of Sarah Lee" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA5al07qPeIgXk-SoZGWERnhn4Ug-5L6jL591FWbctM_rzSTC4Ih4hADcsFG-KNQXES3WI7ChlyVn1CnFBPt17d2Sc5zEwwh8xFH09Azf8KWuOAcwR4TpVDWTN_dUt7WQrCxPkh9gKV9YLKoQT0woxSXQFo72WBlhBDJVrAstxsTx2acEhCT_JY_N2qVfFGF248Cehouo-G53L_BCwxb1gfkded0pBSl81HEDeM-LQw0ucy3gFkHQq5fPQYdSPaEGGI7h7-DVF6o-w"/>
+<div class="flex-1">
+<p class="text-text-light-primary dark:text-white text-base font-bold leading-tight">Sarah Lee</p>
+<p class="text-text-light-secondary dark:text-gray-400 text-sm font-normal leading-normal">Marketing Department</p>
+</div>
+<p class="text-text-light-secondary dark:text-gray-400 text-sm font-normal leading-normal">5 days ago</p>
+</div>
+<div>
+<p class="text-text-light-primary dark:text-white text-lg font-bold leading-tight tracking-[-0.015em]">Req #M-2345: Software Licenses</p>
+<p class="text-text-light-secondary dark:text-gray-400 text-sm font-normal leading-normal mt-1">2 items: Design Pro, Analytics Suite</p>
+</div>
+<div class="grid grid-cols-2 gap-x-4 gap-y-2 text-sm">
+<div>
+<p class="text-text-light-secondary dark:text-gray-400 font-normal">Total Cost</p>
+<p class="text-text-light-primary dark:text-white font-medium">$499.00</p>
+</div>
+<div>
+<p class="text-text-light-secondary dark:text-gray-400 font-normal">Vendor</p>
+<p class="text-text-light-primary dark:text-white font-medium">Creative Software Co.</p>
+</div>
+</div>
+<!-- Progress Bar -->
+<div class="flex flex-col gap-2">
+<div class="flex gap-6 justify-between">
+<p class="text-text-light-secondary dark:text-gray-400 text-sm font-medium leading-normal">Marketing Q4 Budget</p>
+<p class="text-success text-sm font-bold leading-normal">35% Used</p>
+</div>
+<div class="h-2 rounded-full bg-surface-light-secondary dark:bg-white/10">
+<div class="h-2 rounded-full bg-success" style="width: 35%;"></div>
+</div>
+</div>
+</div>
+<!-- Action Buttons -->
+<div class="grid grid-cols-3 gap-2 border-t border-surface-light-secondary dark:border-white/10 p-2">
+<button class="flex h-10 items-center justify-center gap-x-2 rounded-lg bg-danger/10 text-danger text-sm font-bold">
+<span class="material-symbols-outlined text-base">close</span>
+<span>Reject</span>
+</button>
+<button class="flex h-10 items-center justify-center gap-x-2 rounded-lg bg-warning/20 text-yellow-600 dark:text-warning text-sm font-bold">
+<span class="material-symbols-outlined text-base">send</span>
+<span>Send Back</span>
+</button>
+<button class="flex h-10 items-center justify-center gap-x-2 rounded-lg bg-success text-white text-sm font-bold">
+<span class="material-symbols-outlined text-base">check</span>
+<span>Approve</span>
+</button>
+</div>
+</div>
+<!-- Empty State -->
+<div class="flex flex-col items-center justify-center text-center py-16 px-4">
+<div class="flex items-center justify-center h-20 w-20 rounded-full bg-primary/10 mb-4">
+<span class="material-symbols-outlined text-4xl text-primary">task_alt</span>
+</div>
+<h3 class="text-text-light-primary dark:text-white text-lg font-bold">All Caught Up!</h3>
+<p class="text-text-light-secondary dark:text-gray-400 mt-1 max-w-xs">There are no more pending requests to review at this time.</p>
+</div>
+</main>
+</div>
+</body></html>

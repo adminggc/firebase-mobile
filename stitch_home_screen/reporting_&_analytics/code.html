@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Reports &amp; Analytics</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#0052CC",
+                        "background-light": "#F8F9FA",
+                        "background-dark": "#1a1c1e",
+                        "card-light": "#ffffff",
+                        "card-dark": "#252729",
+                        "text-primary-light": "#1a1c1e",
+                        "text-primary-dark": "#e2e2e6",
+                        "text-secondary-light": "#5a5d61",
+                        "text-secondary-dark": "#a9adb2",
+                        "border-light": "#e1e3e6",
+                        "border-dark": "#44474a",
+                        "green": "#006400",
+                        "red": "#B3261E"
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "0.75rem",
+                        "xl": "1rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            font-size: 24px;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-text-primary-light dark:text-text-primary-dark">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<!-- Top App Bar -->
+<div class="flex items-center bg-background-light dark:bg-background-dark p-4 pb-2 justify-between sticky top-0 z-10 border-b border-border-light dark:border-border-dark">
+<div class="flex size-12 shrink-0 items-center justify-start">
+<span class="material-symbols-outlined">arrow_back</span>
+</div>
+<h2 class="text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center">Reports &amp; Analytics</h2>
+<div class="flex w-12 items-center justify-end">
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-10 w-10 text-text-primary-light dark:text-text-primary-dark">
+<span class="material-symbols-outlined">ios_share</span>
+</button>
+</div>
+</div>
+<!-- Chips / Filters -->
+<div class="flex gap-2 p-4 overflow-x-auto whitespace-nowrap">
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-full bg-primary/10 dark:bg-primary/20 pl-4 pr-4">
+<span class="material-symbols-outlined text-primary dark:text-primary-dark text-[20px]">calendar_today</span>
+<p class="text-sm font-medium leading-normal text-primary dark:text-primary-dark">Last 30 Days</p>
+<span class="material-symbols-outlined text-primary dark:text-primary-dark text-[20px]">arrow_drop_down</span>
+</button>
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-full bg-card-light dark:bg-card-dark border border-border-light dark:border-border-dark pl-4 pr-4">
+<p class="text-sm font-medium leading-normal text-text-secondary-light dark:text-text-secondary-dark">Category: All</p>
+<span class="material-symbols-outlined text-text-secondary-light dark:text-text-secondary-dark text-[20px]">arrow_drop_down</span>
+</button>
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-full bg-card-light dark:bg-card-dark border border-border-light dark:border-border-dark pl-4 pr-4">
+<p class="text-sm font-medium leading-normal text-text-secondary-light dark:text-text-secondary-dark">Vendor: All</p>
+<span class="material-symbols-outlined text-text-secondary-light dark:text-text-secondary-dark text-[20px]">arrow_drop_down</span>
+</button>
+</div>
+<!-- KPI Stats -->
+<div class="grid grid-cols-2 gap-4 p-4">
+<div class="flex flex-col gap-1 rounded-xl p-4 bg-card-light dark:bg-card-dark border border-border-light dark:border-border-dark">
+<p class="text-sm font-medium leading-normal text-text-secondary-light dark:text-text-secondary-dark">Total Spend</p>
+<p class="tracking-tight text-2xl font-bold leading-tight">$12,450.78</p>
+<p class="text-green text-sm font-medium leading-normal">+5.2%</p>
+</div>
+<div class="flex flex-col gap-1 rounded-xl p-4 bg-card-light dark:bg-card-dark border border-border-light dark:border-border-dark">
+<p class="text-sm font-medium leading-normal text-text-secondary-light dark:text-text-secondary-dark">Budget vs Actual</p>
+<p class="tracking-tight text-2xl font-bold leading-tight">85%</p>
+<p class="text-red text-sm font-medium leading-normal">-2.1%</p>
+</div>
+<div class="flex flex-col gap-1 rounded-xl p-4 bg-card-light dark:bg-card-dark border border-border-light dark:border-border-dark">
+<p class="text-sm font-medium leading-normal text-text-secondary-light dark:text-text-secondary-dark">Transactions</p>
+<p class="tracking-tight text-2xl font-bold leading-tight">142</p>
+</div>
+<div class="flex flex-col gap-1 rounded-xl p-4 bg-card-light dark:bg-card-dark border border-border-light dark:border-border-dark">
+<p class="text-sm font-medium leading-normal text-text-secondary-light dark:text-text-secondary-dark">Top Category</p>
+<p class="tracking-tight text-2xl font-bold leading-tight truncate">Software</p>
+</div>
+</div>
+<!-- Chart Section -->
+<div class="px-4 py-2">
+<div class="rounded-xl border border-border-light dark:border-border-dark bg-card-light dark:bg-card-dark">
+<!-- Segmented Buttons -->
+<div class="flex p-2">
+<div class="flex h-10 flex-1 items-center justify-center rounded-lg bg-background-light dark:bg-background-dark p-1">
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-md px-2 has-[:checked]:bg-card-light dark:has-[:checked]:bg-card-dark has-[:checked]:shadow-sm has-[:checked]:text-text-primary-light dark:has-[:checked]:text-text-primary-dark text-text-secondary-light dark:text-text-secondary-dark text-sm font-medium leading-normal">
+<span class="truncate">Trends</span>
+<input checked="" class="invisible w-0" name="chart-type" type="radio" value="Trends"/>
+</label>
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-md px-2 has-[:checked]:bg-card-light dark:has-[:checked]:bg-card-dark has-[:checked]:shadow-sm has-[:checked]:text-text-primary-light dark:has-[:checked]:text-text-primary-dark text-text-secondary-light dark:text-text-secondary-dark text-sm font-medium leading-normal">
+<span class="truncate">Categories</span>
+<input class="invisible w-0" name="chart-type" type="radio" value="Categories"/>
+</label>
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-md px-2 has-[:checked]:bg-card-light dark:has-[:checked]:bg-card-dark has-[:checked]:shadow-sm has-[:checked]:text-text-primary-light dark:has-[:checked]:text-text-primary-dark text-text-secondary-light dark:text-text-secondary-dark text-sm font-medium leading-normal">
+<span class="truncate">Vendors</span>
+<input class="invisible w-0" name="chart-type" type="radio" value="Vendors"/>
+</label>
+</div>
+</div>
+<!-- Chart -->
+<div class="flex flex-wrap gap-4 px-4 py-4">
+<div class="flex w-full flex-1 flex-col gap-2">
+<p class="text-base font-medium leading-normal">Spending Trend</p>
+<p class="tracking-tight text-[32px] font-bold leading-tight truncate">$12,450.78</p>
+<div class="flex gap-1">
+<p class="text-text-secondary-light dark:text-text-secondary-dark text-sm font-normal leading-normal">Last 30 Days</p>
+<p class="text-green text-sm font-medium leading-normal">+5.2%</p>
+</div>
+<div class="flex min-h-[180px] flex-1 flex-col gap-6 pt-4">
+<svg fill="none" height="148" preserveaspectratio="none" viewbox="-3 0 478 150" width="100%" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 109C18.1538 109 18.1538 21 36.3077 21C54.4615 21 54.4615 41 72.6154 41C90.7692 41 90.7692 93 108.923 93C127.077 93 127.077 33 145.231 33C163.385 33 163.385 101 181.538 101C199.692 101 199.692 61 217.846 61C236 61 236 45 254.154 45C272.308 45 272.308 121 290.462 121C308.615 121 308.615 149 326.769 149C344.923 149 344.923 1 363.077 1C381.231 1 381.231 81 399.385 81C417.538 81 417.538 129 435.692 129C453.846 129 453.846 25 472 25V149H326.769H0V109Z" fill="url(#paint0_linear_chart)"></path>
+<path d="M0 109C18.1538 109 18.1538 21 36.3077 21C54.4615 21 54.4615 41 72.6154 41C90.7692 41 90.7692 93 108.923 93C127.077 93 127.077 33 145.231 33C163.385 33 163.385 101 181.538 101C199.692 101 199.692 61 217.846 61C236 61 236 45 254.154 45C272.308 45 272.308 121 290.462 121C308.615 121 308.615 149 326.769 149C344.923 149 344.923 1 363.077 1C381.231 1 381.231 81 399.385 81C417.538 81 417.538 129 435.692 129C453.846 129 453.846 25 472 25" stroke="#0052CC" stroke-linecap="round" stroke-width="3"></path>
+<defs>
+<lineargradient gradientunits="userSpaceOnUse" id="paint0_linear_chart" x1="236" x2="236" y1="1" y2="149">
+<stop stop-color="#0052CC" stop-opacity="0.2"></stop>
+<stop offset="1" stop-color="#0052CC" stop-opacity="0"></stop>
+</lineargradient>
+</defs>
+</svg>
+<div class="flex justify-around">
+<p class="text-text-secondary-light dark:text-text-secondary-dark text-xs font-bold leading-normal tracking-[0.015em]">W1</p>
+<p class="text-text-secondary-light dark:text-text-secondary-dark text-xs font-bold leading-normal tracking-[0.015em]">W2</p>
+<p class="text-text-secondary-light dark:text-text-secondary-dark text-xs font-bold leading-normal tracking-[0.015em]">W3</p>
+<p class="text-text-secondary-light dark:text-text-secondary-dark text-xs font-bold leading-normal tracking-[0.015em]">W4</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Recent Reports List -->
+<div class="flex flex-col gap-4 p-4 pb-24">
+<h3 class="text-base font-bold leading-tight">Recent Reports</h3>
+<div class="flex flex-col gap-2">
+<div class="flex items-center gap-4 rounded-lg bg-card-light dark:bg-card-dark p-3 border border-border-light dark:border-border-dark">
+<div class="flex h-12 w-12 items-center justify-center rounded-full bg-primary/10 dark:bg-primary/20">
+<span class="material-symbols-outlined text-primary">description</span>
+</div>
+<div class="flex-1">
+<p class="font-semibold text-text-primary-light dark:text-text-primary-dark">Q3 2023 Vendor Performance</p>
+<p class="text-sm text-text-secondary-light dark:text-text-secondary-dark">Generated: Oct 2, 2023</p>
+</div>
+<span class="material-symbols-outlined text-text-secondary-light dark:text-text-secondary-dark">more_vert</span>
+</div>
+<div class="flex items-center gap-4 rounded-lg bg-card-light dark:bg-card-dark p-3 border border-border-light dark:border-border-dark">
+<div class="flex h-12 w-12 items-center justify-center rounded-full bg-primary/10 dark:bg-primary/20">
+<span class="material-symbols-outlined text-primary">summarize</span>
+</div>
+<div class="flex-1">
+<p class="font-semibold text-text-primary-light dark:text-text-primary-dark">September Expense Report</p>
+<p class="text-sm text-text-secondary-light dark:text-text-secondary-dark">Generated: Oct 1, 2023</p>
+</div>
+<span class="material-symbols-outlined text-text-secondary-light dark:text-text-secondary-dark">more_vert</span>
+</div>
+<div class="flex items-center gap-4 rounded-lg bg-card-light dark:bg-card-dark p-3 border border-border-light dark:border-border-dark">
+<div class="flex h-12 w-12 items-center justify-center rounded-full bg-primary/10 dark:bg-primary/20">
+<span class="material-symbols-outlined text-primary">description</span>
+</div>
+<div class="flex-1">
+<p class="font-semibold text-text-primary-light dark:text-text-primary-dark">Software Spend Analysis</p>
+<p class="text-sm text-text-secondary-light dark:text-text-secondary-dark">Generated: Sep 28, 2023</p>
+</div>
+<span class="material-symbols-outlined text-text-secondary-light dark:text-text-secondary-dark">more_vert</span>
+</div>
+</div>
+</div>
+<!-- Floating Action Button -->
+<div class="fixed bottom-6 right-6">
+<button class="flex h-14 w-14 items-center justify-center rounded-full bg-primary text-white shadow-lg">
+<span class="material-symbols-outlined">add</span>
+</button>
+</div>
+</div>
+</body></html>

@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Budget Allocations</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#1E8449",
+                        "background-light": "#f2f2f7",
+                        "background-dark": "#102219",
+                        "progress-low": "#2ECC71",
+                        "progress-medium": "#F1C40F",
+                        "progress-high": "#E74C3C",
+                        "surface-light": "#ffffff",
+                        "surface-dark": "#1C1C1E",
+                        "text-primary-light": "#1C1C1E",
+                        "text-primary-dark": "#ffffff",
+                        "text-secondary-light": "#8E8E93",
+                        "text-secondary-dark": "#a0a0a0",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "0.75rem",
+                        "xl": "1rem",
+                        "full": "9999px",
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative mx-auto flex h-auto min-h-screen w-full max-w-lg flex-col overflow-x-hidden">
+<!-- Top App Bar -->
+<div class="flex items-center bg-background-light dark:bg-background-dark p-4 pb-2 justify-between sticky top-0 z-10">
+<h1 class="text-text-primary-light dark:text-text-primary-dark text-2xl font-bold leading-tight tracking-[-0.015em] flex-1">Budgets</h1>
+<div class="flex items-center justify-end gap-2">
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-10 w-10 bg-primary/20 dark:bg-primary/20 text-primary">
+<span class="material-symbols-outlined text-2xl">history</span>
+</button>
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-10 w-10 bg-primary text-white">
+<span class="material-symbols-outlined text-2xl">add</span>
+</button>
+</div>
+</div>
+<!-- Stats -->
+<div class="flex flex-wrap gap-3 p-4">
+<div class="flex min-w-[158px] flex-1 flex-col gap-2 rounded-lg p-4 bg-surface-light dark:bg-surface-dark shadow-sm">
+<p class="text-text-secondary-light dark:text-text-secondary-dark text-sm font-medium leading-normal">Total Budget</p>
+<p class="text-text-primary-light dark:text-text-primary-dark tracking-light text-xl font-bold leading-tight">$50,000</p>
+</div>
+<div class="flex min-w-[158px] flex-1 flex-col gap-2 rounded-lg p-4 bg-surface-light dark:bg-surface-dark shadow-sm">
+<p class="text-text-secondary-light dark:text-text-secondary-dark text-sm font-medium leading-normal">Total Spent</p>
+<p class="text-text-primary-light dark:text-text-primary-dark tracking-light text-xl font-bold leading-tight">$27,800</p>
+</div>
+<div class="flex min-w-full flex-col gap-2 rounded-lg p-4 bg-surface-light dark:bg-surface-dark shadow-sm">
+<p class="text-text-secondary-light dark:text-text-secondary-dark text-sm font-medium leading-normal">Remaining</p>
+<p class="text-text-primary-light dark:text-text-primary-dark tracking-light text-2xl font-bold leading-tight">$22,200</p>
+</div>
+</div>
+<!-- SearchBar -->
+<div class="px-4 py-2">
+<label class="flex flex-col min-w-40 h-12 w-full">
+<div class="flex w-full flex-1 items-stretch rounded-lg h-full">
+<div class="text-text-secondary-light dark:text-text-secondary-dark flex border-none bg-surface-light dark:bg-surface-dark items-center justify-center pl-4 rounded-l-lg border-r-0">
+<span class="material-symbols-outlined text-2xl">search</span>
+</div>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-text-primary-light dark:text-text-primary-dark focus:outline-0 focus:ring-0 border-none bg-surface-light dark:bg-surface-dark focus:border-none h-full placeholder:text-text-secondary-light dark:placeholder:text-text-secondary-dark px-4 rounded-l-none border-l-0 pl-2 text-base font-normal leading-normal" placeholder="Search for a budget..." value=""/>
+</div>
+</label>
+</div>
+<!-- Chips -->
+<div class="flex gap-2 p-4 pt-2 overflow-x-auto">
+<button class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-full bg-primary/20 text-primary px-4">
+<p class="text-sm font-medium leading-normal">Sort by Name</p>
+<span class="material-symbols-outlined text-xl">arrow_downward</span>
+</button>
+<button class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-full bg-surface-light dark:bg-surface-dark text-text-secondary-light dark:text-text-secondary-dark px-4">
+<p class="text-sm font-medium leading-normal">Amount Remaining</p>
+</button>
+<button class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-full bg-surface-light dark:bg-surface-dark text-text-secondary-light dark:text-text-secondary-dark px-4">
+<p class="text-sm font-medium leading-normal">Highest Spending</p>
+</button>
+</div>
+<!-- Section Header -->
+<h2 class="text-text-primary-light dark:text-text-primary-dark text-xl font-bold leading-tight tracking-[-0.015em] px-4 pb-3">Current Budgets</h2>
+<!-- Budget Category List -->
+<div class="flex flex-col gap-3 px-4 pb-24">
+<!-- Budget Category Card 1 -->
+<div class="flex flex-col gap-4 rounded-lg bg-surface-light dark:bg-surface-dark p-4 shadow-sm">
+<div class="flex items-center justify-between">
+<p class="text-base font-bold text-text-primary-light dark:text-text-primary-dark">Marketing Campaigns</p>
+<button class="text-text-secondary-light dark:text-text-secondary-dark">
+<span class="material-symbols-outlined">more_vert</span>
+</button>
+</div>
+<div class="flex flex-col gap-2">
+<div class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-2.5">
+<div class="bg-progress-medium h-2.5 rounded-full" style="width: 55%"></div>
+</div>
+<div class="flex justify-between">
+<p class="text-sm text-text-secondary-light dark:text-text-secondary-dark">Spent: <span class="font-semibold text-text-primary-light dark:text-text-primary-dark">$5,500</span></p>
+<p class="text-sm text-text-secondary-light dark:text-text-secondary-dark">of $10,000</p>
+</div>
+</div>
+</div>
+<!-- Budget Category Card 2 -->
+<div class="flex flex-col gap-4 rounded-lg bg-surface-light dark:bg-surface-dark p-4 shadow-sm">
+<div class="flex items-center justify-between">
+<p class="text-base font-bold text-text-primary-light dark:text-text-primary-dark">Software Subscriptions</p>
+<button class="text-text-secondary-light dark:text-text-secondary-dark">
+<span class="material-symbols-outlined">more_vert</span>
+</button>
+</div>
+<div class="flex flex-col gap-2">
+<div class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-2.5">
+<div class="bg-progress-high h-2.5 rounded-full" style="width: 92%"></div>
+</div>
+<div class="flex justify-between">
+<p class="text-sm text-text-secondary-light dark:text-text-secondary-dark">Spent: <span class="font-semibold text-text-primary-light dark:text-text-primary-dark">$4,600</span></p>
+<p class="text-sm text-text-secondary-light dark:text-text-secondary-dark">of $5,000</p>
+</div>
+</div>
+</div>
+<!-- Budget Category Card 3 -->
+<div class="flex flex-col gap-4 rounded-lg bg-surface-light dark:bg-surface-dark p-4 shadow-sm">
+<div class="flex items-center justify-between">
+<p class="text-base font-bold text-text-primary-light dark:text-text-primary-dark">Travel &amp; Expenses</p>
+<button class="text-text-secondary-light dark:text-text-secondary-dark">
+<span class="material-symbols-outlined">more_vert</span>
+</button>
+</div>
+<div class="flex flex-col gap-2">
+<div class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-2.5">
+<div class="bg-progress-low h-2.5 rounded-full" style="width: 30%"></div>
+</div>
+<div class="flex justify-between">
+<p class="text-sm text-text-secondary-light dark:text-text-secondary-dark">Spent: <span class="font-semibold text-text-primary-light dark:text-text-primary-dark">$4,500</span></p>
+<p class="text-sm text-text-secondary-light dark:text-text-secondary-dark">of $15,000</p>
+</div>
+</div>
+</div>
+<!-- Budget Category Card 4 -->
+<div class="flex flex-col gap-4 rounded-lg bg-surface-light dark:bg-surface-dark p-4 shadow-sm">
+<div class="flex items-center justify-between">
+<p class="text-base font-bold text-text-primary-light dark:text-text-primary-dark">Office Supplies</p>
+<button class="text-text-secondary-light dark:text-text-secondary-dark">
+<span class="material-symbols-outlined">more_vert</span>
+</button>
+</div>
+<div class="flex flex-col gap-2">
+<div class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-2.5">
+<div class="bg-progress-low h-2.5 rounded-full" style="width: 15%"></div>
+</div>
+<div class="flex justify-between">
+<p class="text-sm text-text-secondary-light dark:text-text-secondary-dark">Spent: <span class="font-semibold text-text-primary-light dark:text-text-primary-dark">$300</span></p>
+<p class="text-sm text-text-secondary-light dark:text-text-secondary-dark">of $2,000</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</body></html>
